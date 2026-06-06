@@ -1,0 +1,1 @@
+ACTION=="add|change", SUBSYSTEM=="input", ATTRS{id/vendor}=="2808", ATTRS{id/product}=="5662", ATTRS{name}=="*UNKNOWN*", ENV{LIBINPUT_IGNORE_DEVICE}="1"
